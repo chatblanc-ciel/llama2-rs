@@ -1,0 +1,38 @@
+[package]
+name = "llama2-rs"
+version = "0.1.0"
+edition = "2024"
+
+[features]
+default = ["ndarray"]
+ndarray = ["burn/ndarray"]
+wgpu = ["burn/wgpu"]
+cuda = ["burn/cuda"]
+
+[dependencies]
+burn = { version = "0.20", features = ["train"] }
+clap = { version = "4", features = ["derive"] }
+anyhow = "1"
+rand = "0.9"
+memmap2 = "0.9"
+rayon = "1"
+
+[[bin]]
+name = "infer-cpu"
+path = "src/bin/infer_cpu.rs"
+
+[[bin]]
+name = "infer"
+path = "src/bin/infer.rs"
+
+[[bin]]
+name = "train"
+path = "src/bin/train.rs"
+
+[[bin]]
+name = "train-cpu"
+path = "src/bin/train_cpu.rs"
+
+[[bin]]
+name = "gen-test-data"
+path = "src/bin/gen_test_data.rs"

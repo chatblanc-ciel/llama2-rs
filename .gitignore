@@ -1,0 +1,20 @@
+/target
+*.pdb
+
+# Model checkpoints (large binaries)
+*.bin
+!assets/**/*.bin
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Claude Code
+.claude/
+
+# OS
+.DS_Store
+Thumbs.db

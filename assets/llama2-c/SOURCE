@@ -1,0 +1,4 @@
+tokenizer.bin
+  Source: https://github.com/karpathy/llama2.c
+  Author: Andrej Karpathy
+  License: MIT
